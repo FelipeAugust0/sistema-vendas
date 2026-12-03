@@ -1,6 +1,10 @@
 # Sistema de Vendas
 
-Projeto desenvolvido em Java com Spring Boot para gerenciamento de vendas.
+Aplicação web para cadastro de produtos e clientes e registro de pedidos, com Spring Boot e PostgreSQL.
+
+**Fluxo da aplicação** — Navegador → aplicação Spring Boot (MVC e Thymeleaf) → PostgreSQL. O Docker Compose inicia o banco no ambiente local. O Dockerfile define a imagem usada no deploy.
+
+[Executar localmente](#executar-e-testar) · [Deploy no Render](#deploy-no-render)
 
 Aplicação: https://sistema-vendas-8b0n.onrender.com/
 
